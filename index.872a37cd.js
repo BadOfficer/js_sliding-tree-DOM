@@ -1,0 +1,2 @@
+document.addEventListener("DOMContentLoaded",function(){var e=document.querySelector(".tree");e.querySelectorAll("li").forEach(function(e){if(e.querySelector("ul")){var t=e.childNodes[0];if(""!==t.data.trim()){var r=document.createElement("span");r.textContent=t.data.trim(),e.prepend(r),t.remove()}}}),e.addEventListener("click",function(e){var t=e.target;if("SPAN"===t.tagName){var r=t.parentNode.querySelector("ul");r&&r.toggleAttribute("hidden")}})});
+//# sourceMappingURL=index.872a37cd.js.map
